@@ -1,2 +1,49 @@
-# OIBSIP-Python-Task5--ChatApplication
-### Project Description  **Real-Time Multi-Client Chat Application** — Developed a real-time chat application using **Python, TCP socket programming, and multithreading**. The application supports multiple clients, real-time bidirectional messaging, usernames, timestamps, message broadcasting, and graceful disconnection handling.
+# Python Chat Application
+
+## Description
+A real-time chat application developed using Python Socket Programming and Threading. The application allows two users to exchange messages over localhost.
+
+## Features
+
+- Real-time messaging
+- Client-Server Architecture
+- Bidirectional Communication
+- Timestamp for Messages
+- Runs on Localhost
+- Multi-threading for simultaneous send and receive
+
+## Technologies Used
+
+- Python
+- Socket
+- Threading
+- Datetime
+
+## How to Run
+
+### Start Server
+
+```bash
+python server.py
+```
+
+### Start Client
+
+```bash
+python client.py
+```
+
+## Project Structure
+
+```
+chat-application/
+│
+├── server.py
+├── client.py
+├── README.md
+└── requirements.txt
+```
+
+## Author
+
+Prasanna
